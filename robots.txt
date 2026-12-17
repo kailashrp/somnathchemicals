@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kailashrp.github.io/somnathchemicals/sitemap.xml
